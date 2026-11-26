@@ -14,10 +14,10 @@ Public legal pages for the Keqing Discord application.
 2. Under **Build and deployment → Source**, select **GitHub Actions**.
 3. The workflow at `.github/workflows/pages.yml` deploys the site on pushes to `main`.
 
-Expected URL: https://tiltful.github.io/keqing-legal/
+Published site: https://tiltful.github.io/keqing-legal/
 
-## Before publishing the legal URLs
+## Maintenance
 
-The documents are drafts and contain `[TODO: ...]` placeholders. Resolve every placeholder and verify the statements against the production bot and infrastructure. In particular, confirm the operator/contact details, actual data fields, OCR image/text retention, backup contents and retention, hosting regions, subprocessors, and deletion procedures.
+Review the Terms and Privacy Policy whenever the bot's features, data processing, hosting, or retention practices change. The documents should describe production behavior accurately.
 
 This repository contains public-facing documents only. It does not contain the bot source code or secrets.
